@@ -5,8 +5,32 @@
  "n": 2925,
  "misses": 1,
  "done_tasks": [],
- "pause_until": 1797402591.0063968,
- "cycle_reqs": 1400,
+ "pause_until": 0,
+ "cycle_reqs": 0,
  "disc": 1,
- "blocked_runs": 0
+ "blocked_runs": 0,
+ "gapq": [
+  [
+   0,
+   2018
+  ],
+  [
+   0,
+   2017
+  ],
+  [
+   0,
+   2016
+  ]
+ ],
+ "gapv": 1,
+ "gapstats": {
+  "adms_plovdiv": {
+   "2019": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
+   }
+  }
+ }
 }
