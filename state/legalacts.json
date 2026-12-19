@@ -1,10 +1,12 @@
 {
- "task": 0,
- "year_i": 10,
+ "task": 1,
+ "year_i": 0,
  "kind_i": 0,
  "n": 1,
  "misses": 0,
- "done_tasks": [],
+ "done_tasks": [
+  "adms_plovdiv"
+ ],
  "pause_until": 0,
  "cycle_reqs": 760,
  "disc": 0,
@@ -64,12 +66,5 @@
     "acts": 0
    }
   }
- },
- "vlist": [
-  [
-   2010,
-   "06"
-  ]
- ],
- "vi": 1
+ }
 }
