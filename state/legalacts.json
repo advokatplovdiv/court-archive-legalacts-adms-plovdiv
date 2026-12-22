@@ -8,15 +8,10 @@
   "adms_plovdiv"
  ],
  "pause_until": 0,
- "cycle_reqs": 655,
+ "cycle_reqs": 1086,
  "disc": 0,
  "blocked_runs": 0,
- "gapq": [
-  [
-   1,
-   2013
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "gapstats": {
   "adms_plovdiv": {
@@ -76,6 +71,11 @@
     "probed": 132,
     "found_cases": 8,
     "acts": 8
+   },
+   "2013": {
+    "probed": 140,
+    "found_cases": 7,
+    "acts": 7
    }
   }
  }
