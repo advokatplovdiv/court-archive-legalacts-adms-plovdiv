@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-adms-plovdiv",
- "updated": "2026-12-22 11:40 UTC",
+ "updated": "2026-12-22 12:09 UTC",
  "tasks": [
   {
    "court": "adms_plovdiv",
@@ -18,9 +18,9 @@
    "phase": 2,
    "years": "2014-2010",
    "state": "върви",
-   "at": "2010 вид 09 № 59",
-   "decisions": 2065,
-   "other": 1048
+   "at": "",
+   "decisions": 2092,
+   "other": 1055
   },
   {
    "court": "os_dobrich",
