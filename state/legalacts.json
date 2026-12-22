@@ -9,15 +9,10 @@
   "os_sliven"
  ],
  "pause_until": 0,
- "cycle_reqs": 469,
+ "cycle_reqs": 803,
  "disc": 0,
  "blocked_runs": 0,
- "gapq": [
-  [
-   2,
-   2014
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "gapstats": {
   "adms_plovdiv": {
@@ -97,6 +92,13 @@
     "probed": 260,
     "found_cases": 13,
     "acts": 14
+   }
+  },
+  "os_dobrich": {
+   "2014": {
+    "probed": 113,
+    "found_cases": 8,
+    "acts": 8
    }
   }
  }
