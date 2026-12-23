@@ -2,15 +2,15 @@
  "task": 3,
  "year_i": 2,
  "kind_i": 0,
- "n": 40,
+ "n": 368,
  "misses": 0,
  "done_tasks": [
   "adms_plovdiv",
   "os_sliven",
   "os_dobrich"
  ],
- "pause_until": 1798058452.1176517,
- "cycle_reqs": 1400,
+ "pause_until": 0,
+ "cycle_reqs": 737,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
