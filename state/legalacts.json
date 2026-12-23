@@ -9,7 +9,7 @@
   "os_sliven"
  ],
  "pause_until": 0,
- "cycle_reqs": 591,
+ "cycle_reqs": 1023,
  "disc": 0,
  "blocked_runs": 0,
  "gapq": [
@@ -121,9 +121,9 @@
     "acts": 11
    },
    "2010": {
-    "probed": 157,
-    "found_cases": 1,
-    "acts": 1
+    "probed": 297,
+    "found_cases": 10,
+    "acts": 10
    }
   }
  },
@@ -1361,5 +1361,5 @@
    255
   ]
  ],
- "gi": 157
+ "gi": 297
 }
