@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-adms-plovdiv",
- "updated": "2026-12-23 00:46 UTC",
+ "updated": "2026-12-23 01:17 UTC",
  "tasks": [
   {
    "court": "adms_plovdiv",
@@ -28,9 +28,9 @@
    "phase": 2,
    "years": "2014-2010",
    "state": "върви",
-   "at": "2012 вид 01 № 940",
-   "decisions": 1673,
-   "other": 1406
+   "at": "2012 вид 09 № 15",
+   "decisions": 1684,
+   "other": 1415
   },
   {
    "court": "os_gabrovo",
