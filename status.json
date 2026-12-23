@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-adms-plovdiv",
- "updated": "2026-12-23 16:16 UTC",
+ "updated": "2026-12-23 16:31 UTC",
  "tasks": [
   {
    "court": "adms_plovdiv",
@@ -27,7 +27,7 @@
    "label": "ОС Добрич",
    "phase": 2,
    "years": "2014-2010",
-   "state": "върви",
+   "state": "готово",
    "at": "",
    "decisions": 3031,
    "other": 2519
@@ -37,10 +37,10 @@
    "label": "ОС Габрово",
    "phase": 2,
    "years": "2014-2010",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
-   "other": 0
+   "state": "върви",
+   "at": "2014 вид 05 № 150",
+   "decisions": 79,
+   "other": 61
   },
   {
    "court": "os_haskovo",
