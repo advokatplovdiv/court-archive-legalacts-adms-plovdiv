@@ -2,7 +2,7 @@
  "task": 3,
  "year_i": 0,
  "kind_i": 0,
- "n": 396,
+ "n": 550,
  "misses": 0,
  "done_tasks": [
   "adms_plovdiv",
@@ -10,7 +10,7 @@
   "os_dobrich"
  ],
  "pause_until": 0,
- "cycle_reqs": 596,
+ "cycle_reqs": 1168,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
