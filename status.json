@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-adms-plovdiv",
- "updated": "2026-12-23 18:45 UTC",
+ "updated": "2026-12-23 19:10 UTC",
  "tasks": [
   {
    "court": "adms_plovdiv",
@@ -38,9 +38,9 @@
    "phase": 2,
    "years": "2014-2010",
    "state": "върви",
-   "at": "2013 вид 05 № 1",
-   "decisions": 305,
-   "other": 223
+   "at": "2013 вид 05 № 328",
+   "decisions": 508,
+   "other": 325
   },
   {
    "court": "os_haskovo",
