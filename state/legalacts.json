@@ -13,12 +13,7 @@
  "cycle_reqs": 701,
  "disc": 0,
  "blocked_runs": 0,
- "gapq": [
-  [
-   3,
-   2014
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "gapstats": {
   "adms_plovdiv": {
@@ -125,6 +120,13 @@
     "probed": 308,
     "found_cases": 12,
     "acts": 12
+   }
+  },
+  "os_gabrovo": {
+   "2014": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
    }
   }
  }
