@@ -14,12 +14,7 @@
  "cycle_reqs": 469,
  "disc": 0,
  "blocked_runs": 0,
- "gapq": [
-  [
-   4,
-   2010
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "gapstats": {
   "adms_plovdiv": {
