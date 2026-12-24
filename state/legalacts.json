@@ -10,8 +10,8 @@
   "os_dobrich",
   "os_gabrovo"
  ],
- "pause_until": 1798109635.4193254,
- "cycle_reqs": 1400,
+ "pause_until": 0,
+ "cycle_reqs": 580,
  "disc": 0,
  "blocked_runs": 0,
  "gapq": [
@@ -162,9 +162,9 @@
     "acts": 9
    },
    "2013": {
-    "probed": 23,
-    "found_cases": 1,
-    "acts": 1
+    "probed": 216,
+    "found_cases": 2,
+    "acts": 2
    }
   }
  },
@@ -1058,5 +1058,5 @@
    147
   ]
  ],
- "gi": 23
+ "gi": 216
 }
