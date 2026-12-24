@@ -2,7 +2,7 @@
  "task": 4,
  "year_i": 2,
  "kind_i": 0,
- "n": 339,
+ "n": 577,
  "misses": 0,
  "done_tasks": [
   "adms_plovdiv",
@@ -10,8 +10,8 @@
   "os_dobrich",
   "os_gabrovo"
  ],
- "pause_until": 1798115133.4176204,
- "cycle_reqs": 1400,
+ "pause_until": 0,
+ "cycle_reqs": 568,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
