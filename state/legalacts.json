@@ -9,10 +9,10 @@
   "os_sliven",
   "os_dobrich"
  ],
- "pause_until": 1798070653.8599734,
- "cycle_reqs": 1400,
+ "pause_until": 0,
+ "cycle_reqs": 0,
  "disc": 1,
- "blocked_runs": 0,
+ "blocked_runs": 1,
  "gapq": [],
  "gapv": 1,
  "gapstats": {
