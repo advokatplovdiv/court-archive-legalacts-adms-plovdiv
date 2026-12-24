@@ -11,15 +11,10 @@
   "os_gabrovo"
  ],
  "pause_until": 0,
- "cycle_reqs": 1252,
+ "cycle_reqs": 1279,
  "disc": 0,
  "blocked_runs": 0,
- "gapq": [
-  [
-   4,
-   2012
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "gapstats": {
   "adms_plovdiv": {
@@ -165,6 +160,11 @@
     "probed": 222,
     "found_cases": 5,
     "acts": 5
+   },
+   "2012": {
+    "probed": 10,
+    "found_cases": 3,
+    "acts": 3
    }
   }
  }
