@@ -10,7 +10,7 @@
   "os_dobrich"
  ],
  "pause_until": 0,
- "cycle_reqs": 938,
+ "cycle_reqs": 1162,
  "disc": 0,
  "blocked_runs": 0,
  "gapq": [],
@@ -149,5 +149,16 @@
     "acts": 0
    }
   }
- }
+ },
+ "vlist": [
+  [
+   2011,
+   "01"
+  ],
+  [
+   2011,
+   "09"
+  ]
+ ],
+ "vi": 2
 }
