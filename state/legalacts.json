@@ -1,6 +1,6 @@
 {
  "task": 7,
- "year_i": 4,
+ "year_i": 5,
  "kind_i": 0,
  "n": 1,
  "misses": 0,
@@ -14,10 +14,15 @@
   "adms_shumen"
  ],
  "pause_until": 0,
- "cycle_reqs": 356,
+ "cycle_reqs": 580,
  "disc": 0,
  "blocked_runs": 0,
- "gapq": [],
+ "gapq": [
+  [
+   7,
+   2010
+  ]
+ ],
  "gapv": 1,
  "gapstats": {
   "adms_plovdiv": {
