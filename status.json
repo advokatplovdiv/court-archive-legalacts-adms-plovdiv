@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-adms-plovdiv",
- "updated": "2026-12-25 13:38 UTC",
+ "updated": "2026-12-25 14:10 UTC",
  "tasks": [
   {
    "court": "adms_plovdiv",
@@ -68,9 +68,9 @@
    "phase": 2,
    "years": "2014-2010",
    "state": "върви",
-   "at": "2011 вид 07 № 329",
-   "decisions": 1232,
-   "other": 398
+   "at": "2011 вид 07 № 422",
+   "decisions": 1259,
+   "other": 428
   },
   {
    "court": "adms_yambol",

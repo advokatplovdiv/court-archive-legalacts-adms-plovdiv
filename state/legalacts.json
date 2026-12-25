@@ -2,8 +2,8 @@
  "task": 6,
  "year_i": 3,
  "kind_i": 0,
- "n": 329,
- "misses": 0,
+ "n": 422,
+ "misses": 2,
  "done_tasks": [
   "adms_plovdiv",
   "os_sliven",
@@ -12,8 +12,8 @@
   "os_haskovo",
   "adms_kardzhali"
  ],
- "pause_until": 1798206354.1191943,
- "cycle_reqs": 1400,
+ "pause_until": 0,
+ "cycle_reqs": 447,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
