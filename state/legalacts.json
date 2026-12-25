@@ -15,12 +15,7 @@
  "cycle_reqs": 1247,
  "disc": 0,
  "blocked_runs": 0,
- "gapq": [
-  [
-   5,
-   2010
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "gapstats": {
   "adms_plovdiv": {
@@ -200,6 +195,11 @@
     "acts": 0
    },
    "2011": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
+   },
+   "2010": {
     "probed": 0,
     "found_cases": 0,
     "acts": 0
