@@ -2,8 +2,8 @@
  "task": 7,
  "year_i": 3,
  "kind_i": 0,
- "n": 513,
- "misses": 0,
+ "n": 653,
+ "misses": 132,
  "done_tasks": [
   "adms_plovdiv",
   "os_sliven",
@@ -13,8 +13,8 @@
   "adms_kardzhali",
   "adms_shumen"
  ],
- "pause_until": 0,
- "cycle_reqs": 1078,
+ "pause_until": 1798240284.3477485,
+ "cycle_reqs": 1400,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
