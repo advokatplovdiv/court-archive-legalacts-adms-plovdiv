@@ -164,6 +164,29 @@
   "size_2021": 581
  },
  {
+  "court": "rs_plovdiv",
+  "code": "RC533",
+  "kinds": [
+   "01",
+   "02"
+  ],
+  "case_years": [
+   2011
+  ],
+  "only_case_kinds": {
+   "02": [
+    "АНД",
+    "ЧАНД"
+   ]
+  },
+  "label": "РС Пловдив",
+  "phase": 1,
+  "act_kinds": [
+   "Решение",
+   "Определение"
+  ]
+ },
+ {
   "court": "adms_sliven",
   "label": "АдмС Сливен",
   "code": "AD722",
@@ -180,5 +203,109 @@
    2010
   ],
   "size_2021": 809
+ },
+ {
+  "court": "rs_asenovgrad",
+  "label": "РС Асеновград",
+  "code": "RC531",
+  "phase": 1,
+  "kinds": [
+   "01",
+   "02"
+  ],
+  "case_years": [
+   2020,
+   2019,
+   2018,
+   2017,
+   2016,
+   2015
+  ],
+  "size_2021": 4215,
+  "only_case_kinds": {
+   "02": [
+    "АНД",
+    "ЧАНД"
+   ]
+  },
+  "only_decisions": true
+ },
+ {
+  "court": "rs_nesebar",
+  "label": "РС Несебър",
+  "code": "RC215",
+  "phase": 1,
+  "kinds": [
+   "01",
+   "02"
+  ],
+  "case_years": [
+   2020,
+   2019,
+   2018,
+   2017,
+   2016,
+   2015
+  ],
+  "size_2021": 3582,
+  "only_case_kinds": {
+   "02": [
+    "АНД",
+    "ЧАНД"
+   ]
+  },
+  "only_decisions": true
+ },
+ {
+  "court": "rs_dimitrovgrad",
+  "label": "РС Димитровград",
+  "code": "RC561",
+  "phase": 1,
+  "kinds": [
+   "01",
+   "02"
+  ],
+  "case_years": [
+   2020,
+   2019,
+   2018,
+   2017,
+   2016,
+   2015
+  ],
+  "size_2021": 2988,
+  "only_case_kinds": {
+   "02": [
+    "АНД",
+    "ЧАНД"
+   ]
+  },
+  "only_decisions": true
+ },
+ {
+  "court": "rs_provadiya",
+  "label": "РС Провадия",
+  "code": "RC313",
+  "phase": 1,
+  "kinds": [
+   "01",
+   "02"
+  ],
+  "case_years": [
+   2020,
+   2019,
+   2018,
+   2017,
+   2016,
+   2015
+  ],
+  "size_2021": 2597,
+  "only_case_kinds": {
+   "02": [
+    "АНД",
+    "ЧАНД"
+   ]
+  },
+  "only_decisions": true
  }
 ]
