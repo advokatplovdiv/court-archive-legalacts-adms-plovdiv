@@ -17,12 +17,7 @@
  "cycle_reqs": 850,
  "disc": 0,
  "blocked_runs": 0,
- "gapq": [
-  [
-   7,
-   2014
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "gapstats": {
   "adms_plovdiv": {
@@ -234,6 +229,13 @@
     "acts": 0
    },
    "2010": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
+   }
+  },
+  "adms_yambol": {
+   "2014": {
     "probed": 0,
     "found_cases": 0,
     "acts": 0
