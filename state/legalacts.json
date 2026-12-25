@@ -12,7 +12,7 @@
   "os_haskovo"
  ],
  "pause_until": 0,
- "cycle_reqs": 1247,
+ "cycle_reqs": 1359,
  "disc": 0,
  "blocked_runs": 0,
  "gapq": [],
@@ -205,5 +205,12 @@
     "acts": 0
    }
   }
- }
+ },
+ "vlist": [
+  [
+   2010,
+   "07"
+  ]
+ ],
+ "vi": 1
 }
