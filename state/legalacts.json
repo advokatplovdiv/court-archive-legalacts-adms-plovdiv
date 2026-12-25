@@ -1,6 +1,6 @@
 {
  "task": 6,
- "year_i": 4,
+ "year_i": 5,
  "kind_i": 0,
  "n": 1,
  "misses": 0,
@@ -13,10 +13,15 @@
   "adms_kardzhali"
  ],
  "pause_until": 0,
- "cycle_reqs": 6,
+ "cycle_reqs": 230,
  "disc": 0,
  "blocked_runs": 0,
- "gapq": [],
+ "gapq": [
+  [
+   6,
+   2010
+  ]
+ ],
  "gapv": 1,
  "gapstats": {
   "adms_plovdiv": {
