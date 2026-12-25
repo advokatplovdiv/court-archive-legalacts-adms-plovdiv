@@ -1,9 +1,9 @@
 {
  "task": 6,
- "year_i": 3,
- "kind_i": 1,
- "n": 532,
- "misses": 147,
+ "year_i": 4,
+ "kind_i": 0,
+ "n": 1,
+ "misses": 0,
  "done_tasks": [
   "adms_plovdiv",
   "os_sliven",
@@ -12,11 +12,16 @@
   "os_haskovo",
   "adms_kardzhali"
  ],
- "pause_until": 1798211419.324839,
- "cycle_reqs": 1400,
- "disc": 1,
+ "pause_until": 0,
+ "cycle_reqs": 6,
+ "disc": 0,
  "blocked_runs": 0,
- "gapq": [],
+ "gapq": [
+  [
+   6,
+   2011
+  ]
+ ],
  "gapv": 1,
  "gapstats": {
   "adms_plovdiv": {
