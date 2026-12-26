@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-adms-plovdiv",
- "updated": "2026-12-26 09:06 UTC",
+ "updated": "2026-12-26 09:36 UTC",
  "tasks": [
   {
    "court": "adms_plovdiv",
@@ -88,9 +88,9 @@
    "phase": 1,
    "years": "2011-2011",
    "state": "върви",
-   "at": "2011 вид 02 № 4157",
-   "decisions": 921,
-   "other": 32
+   "at": "2011 вид 02 № 4463",
+   "decisions": 977,
+   "other": 33
   },
   {
    "court": "adms_sliven",
