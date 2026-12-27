@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-adms-plovdiv",
- "updated": "2026-12-27 02:21 UTC",
+ "updated": "2026-12-27 02:53 UTC",
  "tasks": [
   {
    "court": "adms_plovdiv",
@@ -98,9 +98,9 @@
    "phase": 2,
    "years": "2014-2010",
    "state": "върви",
-   "at": "2011 вид 07 № 180",
-   "decisions": 724,
-   "other": 390
+   "at": "2011 вид 07 № 291",
+   "decisions": 776,
+   "other": 416
   },
   {
    "court": "rs_asenovgrad",
