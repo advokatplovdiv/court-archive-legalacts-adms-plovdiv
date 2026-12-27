@@ -1,9 +1,9 @@
 {
- "task": 9,
- "year_i": 5,
+ "task": 10,
+ "year_i": 0,
  "kind_i": 0,
- "n": 1,
- "misses": 0,
+ "n": 472,
+ "misses": 36,
  "done_tasks": [
   "adms_plovdiv",
   "os_sliven",
@@ -13,11 +13,12 @@
   "adms_kardzhali",
   "adms_shumen",
   "adms_yambol",
-  "rs_plovdiv"
+  "rs_plovdiv",
+  "adms_sliven"
  ],
  "pause_until": 0,
- "cycle_reqs": 224,
- "disc": 0,
+ "cycle_reqs": 747,
+ "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
  "gapv": 1,
@@ -297,12 +298,5 @@
     "acts": 0
    }
   }
- },
- "vlist": [
-  [
-   2010,
-   "06"
-  ]
- ],
- "vi": 1
+ }
 }

@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-adms-plovdiv",
- "updated": "2026-12-27 05:42 UTC",
+ "updated": "2026-12-27 06:13 UTC",
  "tasks": [
   {
    "court": "adms_plovdiv",
@@ -97,7 +97,7 @@
    "label": "АдмС Сливен",
    "phase": 2,
    "years": "2014-2010",
-   "state": "върви",
+   "state": "готово",
    "at": "",
    "decisions": 891,
    "other": 456
@@ -107,9 +107,9 @@
    "label": "РС Асеновград",
    "phase": 1,
    "years": "2020-2015",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
+   "state": "върви",
+   "at": "2020 вид 01 № 472",
+   "decisions": 25,
    "other": 0
   },
   {
