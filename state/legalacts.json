@@ -2,8 +2,8 @@
  "task": 9,
  "year_i": 3,
  "kind_i": 0,
- "n": 1,
- "misses": 0,
+ "n": 180,
+ "misses": 1,
  "done_tasks": [
   "adms_plovdiv",
   "os_sliven",
@@ -15,9 +15,9 @@
   "adms_yambol",
   "rs_plovdiv"
  ],
- "pause_until": 0,
- "cycle_reqs": 927,
- "disc": 0,
+ "pause_until": 1798338502.0704384,
+ "cycle_reqs": 1400,
+ "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
  "gapv": 1,
