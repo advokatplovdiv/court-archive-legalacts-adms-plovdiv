@@ -2,7 +2,7 @@
  "task": 10,
  "year_i": 5,
  "kind_i": 1,
- "n": 522,
+ "n": 753,
  "misses": 0,
  "done_tasks": [
   "adms_plovdiv",
@@ -16,8 +16,8 @@
   "rs_plovdiv",
   "adms_sliven"
  ],
- "pause_until": 1798523441.8815868,
- "cycle_reqs": 1400,
+ "pause_until": 0,
+ "cycle_reqs": 438,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
