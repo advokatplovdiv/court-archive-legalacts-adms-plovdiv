@@ -2,7 +2,7 @@
  "task": 13,
  "year_i": 0,
  "kind_i": 0,
- "n": 28,
+ "n": 383,
  "misses": 0,
  "done_tasks": [
   "adms_plovdiv",
@@ -19,8 +19,8 @@
   "rs_nesebar",
   "rs_dimitrovgrad"
  ],
- "pause_until": 1798828522.3750417,
- "cycle_reqs": 1400,
+ "pause_until": 0,
+ "cycle_reqs": 454,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
