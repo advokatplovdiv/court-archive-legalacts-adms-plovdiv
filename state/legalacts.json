@@ -1,9 +1,9 @@
 {
  "task": 13,
- "year_i": 0,
- "kind_i": 1,
- "n": 129,
- "misses": 1,
+ "year_i": 1,
+ "kind_i": 0,
+ "n": 1,
+ "misses": 0,
  "done_tasks": [
   "adms_plovdiv",
   "os_sliven",
@@ -20,10 +20,15 @@
   "rs_dimitrovgrad"
  ],
  "pause_until": 0,
- "cycle_reqs": 403,
- "disc": 1,
+ "cycle_reqs": 928,
+ "disc": 0,
  "blocked_runs": 0,
- "gapq": [],
+ "gapq": [
+  [
+   13,
+   2020
+  ]
+ ],
  "gapv": 1,
  "gapstats": {
   "adms_plovdiv": {
