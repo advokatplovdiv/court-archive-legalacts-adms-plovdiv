@@ -1,9 +1,9 @@
 {
  "task": 12,
- "year_i": 5,
- "kind_i": 1,
- "n": 472,
- "misses": 2,
+ "year_i": 6,
+ "kind_i": 0,
+ "n": 1,
+ "misses": 0,
  "done_tasks": [
   "adms_plovdiv",
   "os_sliven",
@@ -19,10 +19,15 @@
   "rs_nesebar"
  ],
  "pause_until": 0,
- "cycle_reqs": 551,
- "disc": 1,
+ "cycle_reqs": 1355,
+ "disc": 0,
  "blocked_runs": 0,
- "gapq": [],
+ "gapq": [
+  [
+   12,
+   2015
+  ]
+ ],
  "gapv": 1,
  "gapstats": {
   "adms_plovdiv": {
