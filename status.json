@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-adms-plovdiv",
- "updated": "2027-01-01 00:09 UTC",
+ "updated": "2027-01-01 04:14 UTC",
  "tasks": [
   {
    "court": "adms_plovdiv",
@@ -9,6 +9,7 @@
    "years": "2019-2010",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 23862,
    "other": 8005
   },
@@ -19,6 +20,7 @@
    "years": "2014-2010",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 2102,
    "other": 1059
   },
@@ -29,6 +31,7 @@
    "years": "2014-2010",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 3031,
    "other": 2519
   },
@@ -39,6 +42,7 @@
    "years": "2014-2010",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 1328,
    "other": 802
   },
@@ -49,6 +53,7 @@
    "years": "2014-2010",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 2514,
    "other": 1280
   },
@@ -59,6 +64,7 @@
    "years": "2014-2010",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 890,
    "other": 269
   },
@@ -69,6 +75,7 @@
    "years": "2014-2010",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 1347,
    "other": 446
   },
@@ -79,6 +86,7 @@
    "years": "2014-2010",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 849,
    "other": 437
   },
@@ -89,6 +97,7 @@
    "years": "2011-2011",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 2205,
    "other": 68
   },
@@ -99,6 +108,7 @@
    "years": "2014-2010",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 891,
    "other": 456
   },
@@ -109,6 +119,7 @@
    "years": "2020-2015",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 2225,
    "other": 0
   },
@@ -119,6 +130,7 @@
    "years": "2020-2015",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 3874,
    "other": 0
   },
@@ -128,8 +140,9 @@
    "phase": 1,
    "years": "2020-2015",
    "state": "върви",
-   "at": "2017 вид 01 № 1878",
-   "decisions": 1734,
+   "at": "2017 вид 01 № 2096",
+   "from": "",
+   "decisions": 1769,
    "other": 0
   },
   {
@@ -139,6 +152,7 @@
    "years": "2020-2015",
    "state": "чака",
    "at": "",
+   "from": "",
    "decisions": 0,
    "other": 0
   }
