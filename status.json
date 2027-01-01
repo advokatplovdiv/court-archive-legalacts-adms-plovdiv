@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-adms-plovdiv",
- "updated": "2027-01-01 22:54 UTC",
+ "updated": "2027-01-01 23:26 UTC",
  "tasks": [
   {
    "court": "adms_plovdiv",
@@ -151,9 +151,9 @@
    "phase": 1,
    "years": "2020-2015",
    "state": "върви",
-   "at": "2019 вид 01 № 915",
+   "at": "2019 вид 01 № 1119",
    "from": "",
-   "decisions": 369,
+   "decisions": 403,
    "other": 0
   }
  ]
