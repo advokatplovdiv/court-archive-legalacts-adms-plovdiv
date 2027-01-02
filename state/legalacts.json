@@ -1,9 +1,9 @@
 {
  "task": 13,
  "year_i": 3,
- "kind_i": 0,
- "n": 1705,
- "misses": 0,
+ "kind_i": 1,
+ "n": 41,
+ "misses": 4,
  "done_tasks": [
   "adms_plovdiv",
   "os_sliven",
@@ -19,8 +19,8 @@
   "rs_nesebar",
   "rs_dimitrovgrad"
  ],
- "pause_until": 1798891423.630258,
- "cycle_reqs": 1400,
+ "pause_until": 0,
+ "cycle_reqs": 382,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
